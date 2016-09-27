@@ -1,0 +1,307 @@
+# Beschreibung der REST API #
+
+Die Festlegung bzw. Angabe des Identikators (meist der Name) erfolgt über die
+URI und nicht über die JSON Repräsentation. Eventuelle Angaben werden ignoriert.
+
+Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automatisch
+generierte Beschreibung der Schnittstelle in der Web Application Description
+Language (WADL) abrufen.
+
+## ActivationResource ##
+**Methoden:** POST
+
+**URI:** http://DAPNET_CORE_SERVER.org/activation
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Aussenden einer Aktivierung
+
+**Beschreibung:**
+
+*  Erwartet JSON-Repräsentation einer Aktivierung
+*  timestamp wird intern gesetzt, wird also beim POST nicht angegeben
+*  Die Aktivierung wird nicht gespeichert, sondern nur direkt ausgesendet
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "number": 12345,
+    "transmitterGroupNames": [
+        "group"
+    ],
+    "timestamp": "Dec 24, 2015 1:37:31 PM"
+}
+```
+
+## CallSignResource ##
+**Methoden:** GET, PUT, DELETE
+
+**URI:** http://DAPNET_CORE_SERVER.org/callsigns/[NAME]
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Lesen und Erstellen
+*  OWNER_ONLY zum Aktualisieren und Löschen
+*  pagers werden für USER nicht angezeigt
+
+**Beschreibung:**
+
+*  Erwartet JSON-Repräsentation eines CallSigns
+*  GET Abfrage ohne [NAME] liefert alle CallSigns
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "name": " name ",
+    "description": " description ",
+    "pagers": [{
+        "number": 1234567,
+        "name": " name "
+    }],
+    "ownerNames": [
+        "user "
+    ]
+}
+```
+
+## CallResource ##
+**Methoden:** GET, POST
+
+**URI:** http://DAPNET_CORE_SERVER.org/calls[?ownerName=NAME]
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Erstellen
+*  OWNER_ONLY zum Anzeigen der eigenen Calls
+*  ADMIN_ONLY zum Anzeigen aller Calls
+
+**Beschreibung:**
+
+*  Erwartet JSON-Repräsentation eines Calls
+*  timestamp und ownerName werden intern gesetzt, werden also beim POST nicht angegeben
+*  GET Abfrage ohne [?ownerName=NAME] liefert alle Calls
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "text ": "text",
+    "callSignNames": [
+        "callSignName"
+    ],
+    "transmitterGroupNames": [
+        "transmitterGroupName"
+    ],
+    "emergency": false,
+    "timestamp": "Jul 30, 2015 10:57:45 AM",
+    "ownerName": "user"
+}
+```
+
+## NewsResource ##
+**Methoden:** GET, POST
+
+**URI:** http://DAPNET_CORE_SERVER.org/news[?rubricName=NAME]
+
+**Berechtigungen:**
+
+*  OWNER_ONLY zum Anzeigen von News aus der eigenen Rubric
+*  OWNER_ONLY zum Erstellen von News in der eigenen Rubric
+*  ADMIN_ONLY zum Anzeigen aller News
+
+**Beschreibung:**
+
+*  Erwartet JSON-Repräsentation einer News
+*  timestamp und ownerName werden intern gesetzt, werden also beim POST nicht angegeben
+*  GET Abfrage ohne [?rubricName=NAME] liefert alle News
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "text": "text",
+    "rubricName": "rubricName",
+    "number": 1,
+    "timestamp": "Jul 26, 2015 3:24:14 PM",
+    "ownerName": "user"
+}
+```
+
+## NodeResource ##
+**Methoden:** GET, PUT, DELETE
+
+**URI:** http://DAPNET_CORE_SERVER.org/nodes/[NAME]
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Lesen der vorhandenen News
+*  ADMIN_ONLY zum Erstellen, Aktualisieren und Löschen
+*  key und address werden für USER nicht angezeigt
+
+**Beschreibung:**
+*  Erwartet JSON-Repräsentation eines Nodes
+*  key wird intern als Hash gespeichert, beim Erstellen wird die Angabe des gewünschten Keys im Klartext erwartet
+*  GET Abfrage ohne [NAME] liefert alle Nodes
+*  ip_addr akzeptiert neben IP Adressen auch Domains(IP Adresse wird automatisch ermittelt)
+*  hostname wird intern ermittelt und wird beim Erstellen ignoriert (muss also nicht angegeben werden)
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "name": "name",
+    "longitude": "-45.12345678",
+    "latitude": "56.12345678",
+    "address": {
+        "ip_addr": "192.168.000.001",
+        "port": 7800
+        "hostname": "domain.de"
+    },
+    "status": "SUSPENDED",
+    "key": "1000:83608 ec9bb285bec067b5b593c0fd6eaa5512852658a243f:0175eedd753c342e54d8a00a81104c92f49d7848c3592361 "
+}
+```
+
+## RubricResource ##
+**Methoden:** GET, PUT, DELETE
+
+**URI:** http://DAPNET_CORE_SERVER.org/rubrics/[NAME]
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Lesen
+*  OWNER_ONLY zum Aktualisieren und Löschen
+*  ADMIN_ONLY zum Erstellen
+
+**Beschreibung:**
+
+*  Erwartet JSON-Repräsentation einer Rubric
+*  GET Abfrage ohne [NAME] liefert alle Rubrics
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "name": "name",
+    "number": 1,
+    "transmitterGroupNames": [
+        "transmitterGroupName"
+    ],
+    "label": "label",
+    "ownerNames": [
+        "user"
+    ]
+}
+```
+
+## TransmitterGroupResource ##
+**Methoden:** GET, PUT, DELETE
+
+**URI:** http://DAPNET_CORE_SERVER.org/tranmitterGroups/[NAME]
+
+**Berechtigungen:**
+* 
+*  USER_ONLY zum Lesen und Erstellen
+*  OWNER_ONLY zum Aktualisieren und Löschen
+
+**Beschreibung:**
+* 
+*  Erwartet JSON-Repräsentation einer TransmitterGroup
+*  GET Abfrage ohne [NAME] liefert alle TransmitterGroups
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "name": "name",
+    "description": "description",
+    "transmitterNames": [
+        "transmitterName"
+    ],
+    "ownerNames": [
+        "user"
+    ]
+}
+```
+
+## TransmitterResource##
+**Methoden:** GET, PUT, DELETE
+
+**URI:** http://DAPNET_CORE_SERVER.org/tranmitters/[NAME]
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Lesen und Erstellen
+*  OWNER_ONLY zum Aktualisieren und Löschen
+*  address wird für USER nicht angezeigt
+
+**Beschreibung:**
+
+*  Erwartet JSON-Repräsentation eines Transmitters
+*  status wird intern gesetzt, wird also beim PUT nicht angegeben
+*  GET Abfrage ohne [NAME] liefert alle Transmitter
+*  ip_addr akzeptiert neben IP Adressen auch Domains(IP Adresse wird automatisch ermittelt)
+*  hostname wird intern ermittelt und wird beim Erstellen ignoriert (muss also nicht angegeben werden)
+
+
+**Repräsentation:**
+
+```
+{
+    "name": "name",
+    "longitude": "-45.12345678",
+    "latitude": "56.12345678",
+    "power": "100.123",
+    "nodeName": "nodeName",
+    "address": {
+        "ip_addr": "192.168.000.002",
+        "port": 1337
+        "hostname": "domain.de"
+    },
+    "timeSlot": "0123456789 ABCDEF",
+    "ownerNames": [
+        "user "
+    ],
+    "deviceType": "RASPPAGER1",
+    "status": "ONLINE"
+}
+```
+
+## UserResource ##
+**Methoden:** GET, PUT, DELETE
+
+**URI:** http://DAPNET_CORE_SERVER.org/users/[NAME]
+
+**Berechtigungen:**
+
+*  USER_ONLY zum Lesen und Erstellen
+*  OWNER_ONLY zum Aktualisieren und Löschen
+*  ADMIN_ONLY zum Erstellen von Usern mit Administrationsrechten
+*  hash wird für USER nicht angezeigt
+
+**Beschreibung:**
+* 
+*  Erwartet JSON-Repräsentation eines Users
+*  hash wird intern berechnet, beim Erstellen wird die Angabe des gewünschten Passworts unter hash erwartet
+*  GET Abfrage ohne [NAME] liefert alle User
+
+**Repräsentation:**
+
+```
+#!json
+{
+    "name": "user",
+    "hash": "1000: e341d0bb07a946f277a23fe4ed6d05fee126d73a8bf746f0:c146c3aa147b3ecf7e9ecf5b1e173826e129d62a70930965",
+    "mail": "user@user.de",
+    "admin": true
+}
+```
