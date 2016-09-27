@@ -1,4 +1,4 @@
-# Willkommen in der Dokumentation des DAPNET Core
+Willkommen in der Dokumentation des DAPNET Core!
 
 ## Cluster-Komponente ##
 *ToDo*
