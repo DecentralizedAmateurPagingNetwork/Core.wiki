@@ -1,4 +1,3 @@
-# Rückmeldung von Fehlern #
 Kommt es bei der Bearbeitung eines Request der REST Api zu einem Fehler wird stets die JSON Repräsentation eines 
 **ExceptionDescriptors** zurückgegeben. Diese beinhaltet einen Fehlercode, den Namen des Fehlers oder der Ausnahme, sowie eine kurze Beschreibung.
 
