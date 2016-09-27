@@ -4,9 +4,7 @@ Kommt es bei der Bearbeitung eines Request der REST Api zu einem Fehler wird ste
 
 Beispiel:
 
-```
-#!json
-
+```json
 {
   "code": 4040,
   "name": "Not Found",
@@ -16,9 +14,7 @@ Beispiel:
 
 Beim Auftreten von Validierungsfehlern wird ein **ConstraintViolationExceptionDescriptor** zurückgegeben:
 
-```
-#!json
-
+```json
 {
   "violations": [
     {
