@@ -156,7 +156,7 @@ Language (WADL) abrufen.
     "latitude": "56.12345678",
     "address": {
         "ip_addr": "192.168.000.001",
-        "port": 7800
+        "port": 7800,
         "hostname": "domain.de"
     },
     "status": "SUSPENDED",
@@ -257,7 +257,7 @@ Language (WADL) abrufen.
     "nodeName": "nodeName",
     "address": {
         "ip_addr": "192.168.000.002",
-        "port": 1337
+        "port": 1337,
         "hostname": "domain.de"
     },
     "timeSlot": "0123456789 ABCDEF",
