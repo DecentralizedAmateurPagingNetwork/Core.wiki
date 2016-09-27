@@ -1,5 +1,3 @@
-# Beschreibung der REST API #
-
 Die Festlegung bzw. Angabe des Identikators (meist der Name) erfolgt über die
 URI und nicht über die JSON Repräsentation. Eventuelle Angaben werden ignoriert.
 
