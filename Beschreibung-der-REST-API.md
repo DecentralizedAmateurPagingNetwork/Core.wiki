@@ -24,8 +24,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "number": 12345,
     "transmitterGroupNames": [
@@ -53,8 +52,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "name": " name ",
     "description": " description ",
@@ -87,8 +85,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "text ": "text",
     "callSignNames": [
@@ -122,8 +119,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "text": "text",
     "rubricName": "rubricName",
@@ -153,8 +149,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "name": "name",
     "longitude": "-45.12345678",
@@ -187,8 +182,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "name": "name",
     "number": 1,
@@ -219,8 +213,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "name": "name",
     "description": "description",
@@ -255,7 +248,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
+```json
 {
     "name": "name",
     "longitude": "-45.12345678",
@@ -296,8 +289,7 @@ Language (WADL) abrufen.
 
 **Repräsentation:**
 
-```
-#!json
+```json
 {
     "name": "user",
     "hash": "1000: e341d0bb07a946f277a23fe4ed6d05fee126d73a8bf746f0:c146c3aa147b3ecf7e9ecf5b1e173826e129d62a70930965",
