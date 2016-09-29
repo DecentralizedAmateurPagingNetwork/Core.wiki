@@ -98,6 +98,16 @@ Language (WADL) abrufen.
 }
 ```
 
+## CoreResource ##
+**Methoden:** GET
+
+**URI:** http://DAPNET_CORE_SERVER.org/core
+* /core_version: Liefert die Version der DAPNET Cores
+* /api_version: Liefert die Version der REST API
+
+**Berechtigung:**
+EVERYBODY
+
 ## NewsResource ##
 **Methoden:** GET, POST
 
