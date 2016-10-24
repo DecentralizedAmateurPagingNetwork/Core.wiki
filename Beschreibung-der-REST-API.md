@@ -236,7 +236,7 @@ EVERYBODY
 ## TransmitterResource##
 **Methoden:** GET, PUT, DELETE
 
-**URI:** http://DAPNET_CORE_SERVER.org/tranmitters/[NAME]
+**URI:** http://DAPNET_CORE_SERVER.org/transmitters/[NAME]
 
 **Berechtigungen:**
 
