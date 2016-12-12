@@ -152,7 +152,7 @@ EVERYBODY
 *  Erwartet JSON-Repräsentation eines Nodes
 *  key wird intern als Hash gespeichert, beim Erstellen wird die Angabe des gewünschten Keys im Klartext erwartet
 *  address wird automatisch ermittelt und muss beim Erstellen nicht angegeben werden
-*  GET Abfrage ohne [NAME] liefert alle Nodes
+*  GET Abfrage ohne [NAME] liefert alle Nodes (Bei nicht verbundenen Knoten wird keine IP und kein Port geliefert.)
 
 **Repräsentation:**
 
