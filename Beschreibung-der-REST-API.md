@@ -277,29 +277,29 @@ EVERYBODY
 ```
 
 ## UserResource ##
-**Methoden:** GET, PUT, DELETE
+**Methoden:** `GET`, `PUT`, `DELETE`
 
-**URI:** http://DAPNET_CORE_SERVER.org/users/[NAME]
+**URI:** `http://DAPNET_CORE_SERVER.org/users/[NAME]`
 
 **Berechtigungen:**
 
-*  USER_ONLY zum Lesen und Erstellen
-*  OWNER_ONLY zum Aktualisieren und Löschen
-*  ADMIN_ONLY zum Erstellen von Usern mit Administrationsrechten
-*  hash wird für USER nicht angezeigt
+*  `USER_ONLY` zum Lesen und Erstellen
+*  `OWNER_ONLY` zum Aktualisieren und Löschen
+*  `ADMIN_ONLY` zum Erstellen von Usern mit Administrationsrechten
+*  `hash` wird für USER nicht angezeigt
 
 **Beschreibung:**
-* 
 *  Erwartet JSON-Repräsentation eines Users
-*  hash wird intern berechnet, beim Erstellen wird die Angabe des gewünschten Passworts unter hash erwartet
-*  GET Abfrage ohne [NAME] liefert alle User
+*  `hash` wird intern berechnet, beim Erstellen wird die Angabe des gewünschten Passworts unter `hash` erwartet
+    * Wird `hash` bei einem existierenden User leer gelassen, so wird das Passwort nicht geändert
+*  GET Abfragen ohne [NAME] liefert alle User
 
 **Repräsentation:**
 
 ```json
 {
     "name": "user",
-    "hash": "1000: e341d0bb07a946f277a23fe4ed6d05fee126d73a8bf746f0:c146c3aa147b3ecf7e9ecf5b1e173826e129d62a70930965",
+    "hash": "1000:e341d0bb07a946f277a23fe4ed6d05fee126d73a8bf746f0:c146c3aa147b3ecf7e9ecf5b1e173826e129d62a70930965",
     "mail": "user@user.de",
     "admin": true
 }
