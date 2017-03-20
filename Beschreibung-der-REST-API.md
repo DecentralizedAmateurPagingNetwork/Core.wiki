@@ -170,8 +170,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
     "latitude": "56.12345678",
     "address": {
         "ip_addr": "192.168.000.001",
-        "port": 7800,
-        "hostname": "domain.de"
+        "port": 7800
     },
     "status": "SUSPENDED",
     "key": "1000:83608 ec9bb285bec067b5b593c0fd6eaa5512852658a243f:0175eedd753c342e54d8a00a81104c92f49d7848c3592361"
@@ -264,7 +263,6 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 * `status` wird intern gesetzt, wird also beim `PUT` nicht angegeben
 * `GET` Abfrage ohne `[NAME]` liefert alle `Transmitter`
 * `ip_addr` akzeptiert neben IP Adressen auch Domains (IP Adresse wird automatisch ermittelt)
-* `hostname` wird intern ermittelt und wird beim Erstellen ignoriert (muss also nicht angegeben werden)
 
 ### Repräsentation
 ```json
@@ -276,8 +274,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
     "nodeName": "nodeName",
     "address": {
         "ip_addr": "192.168.000.002",
-        "port": 1337,
-        "hostname": "domain.de"
+        "port": 1337
     },
     "timeSlot": "0123456789 ABCDEF",
     "ownerNames": [
