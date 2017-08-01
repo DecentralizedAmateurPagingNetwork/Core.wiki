@@ -31,7 +31,9 @@ command[check_traceroute_pingplot_db0rta]=/usr/lib/nagios/plugins/check_tracerou
 
 command[check_traceroute_pingplot_db0sda]=/usr/lib/nagios/plugins/check_traceroute_pingplot.pl -H 44.225.164.27 -p -v -a -w 800 -c 1500
 
-command[check_traceroute_pingplot_dl5ml]=/usr/lib/nagios/plugins/check_traceroute_pingplot.pl -H 44.225.164.162 -p -v -a -w 800 -c 1500
+command[check_traceroute_pingplot_db0wa]=/usr/lib/nagios/plugins/check_traceroute_pingplot.pl -H 44.225.164.162 -p -v -a -w 800 -c 1500
+
+command[check_traceroute_pingplot_dl5ml]=/usr/lib/nagios/plugins/check_traceroute_pingplot.pl -H 44.225.166.41 -p -v -a -w 800 -c 1500
 
 command[check_traceroute_pingplot_dm0max]=/usr/lib/nagios/plugins/check_traceroute_pingplot.pl -H 44.225.115.4 -p -v -a -w 800 -c 1500
 
