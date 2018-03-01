@@ -120,7 +120,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
     "api": "1.1.3"
 }
 ```
-* `/core_version` und /`api_version`
+* `/core_version` und `/api_version`
 ```json
 {
     "version": "1.1.3"
