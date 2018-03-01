@@ -226,6 +226,35 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 }
 ```
 
+## StatsResource
+
+### Methoden
+* `GET`
+
+### URI
+`http://DAPNET_CORE_SERVER.org/stats`
+
+### Berechtigungen
+* `EVERYBODY`
+
+### Beschreibung
+* Liefert die Statistiken der DAPNET Cores
+
+### Repräsentation
+```json
+{
+    "users": 618,
+    "calls": 284,
+    "callsTotal": 505331,
+    "callSigns": 544,
+    "news": 101,
+    "newsTotal": 0,
+    "rubrics": 69,
+    "nodesTotal": 12,
+    "nodesOnline": 10,
+    "transmittersTotal": 183,
+    "transmittersOnline": 93
+}
 ## TransmitterGroupResource
 
 ### Methoden
