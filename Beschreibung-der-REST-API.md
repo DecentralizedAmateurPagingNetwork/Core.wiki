@@ -105,12 +105,27 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 
 ### URI
 `http://DAPNET_CORE_SERVER.org/core`
+* `/version`: Liefert die Version der DAPNET Cores und der API
 * `/core_version`: Liefert die Version der DAPNET Cores
 * `/api_version`: Liefert die Version der REST API
 
 ### Berechtigungen
 * `EVERYBODY`
 
+### Repräsentation
+* `/version`
+```json
+{
+    "core": "1.1.3.10",
+    "api": "1.1.3"
+}
+```
+* `/core_version` und /`api_version`
+```json
+{
+    "version": "1.1.3"
+}
+```
 ## NewsResource
 
 ### Methoden
