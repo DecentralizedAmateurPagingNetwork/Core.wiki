@@ -4,7 +4,7 @@ Willkommen in der Dokumentation des DAPNET Core!
 *ToDo*
 
 ## Rest-Komponente ##
-* [Beschreibung der API](Beschreibung der REST API)
+* [Beschreibung der API](https://github.com/DecentralizedAmateurPagingNetwork/Core/wiki/Beschreibung-der-REST-API)
 * [Rückmeldung von Fehlern](Rückmeldung von Fehlern)
 
 ## Transmission-Komponente ##
