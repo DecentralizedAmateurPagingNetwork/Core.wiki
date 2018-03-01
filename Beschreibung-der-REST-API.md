@@ -255,6 +255,23 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
     "transmittersTotal": 183,
     "transmittersOnline": 93
 }
+```
+
+## TransmitterControlResource
+
+### Methoden
+* `GET`
+
+### URI
+`http://DAPNET_CORE_SERVER.org/tranmitterControl/sendRubricNames/[NAME]`
+
+### Berechtigungen
+* `ADMIN_ONLY`
+
+### Beschreibung
+* sendet Rubriknamen über gegebenen Transmitter `[NAME]`
+* Gibt `200 OK` zurück falls ausgesandt, jedoch mit leerem body
+
 ## TransmitterGroupResource
 
 ### Methoden
