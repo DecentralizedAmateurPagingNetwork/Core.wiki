@@ -405,10 +405,19 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 * `GET` Abfragen ohne `[NAME]` liefert alle `User`
 
 ### Repräsentation
+#### GET
 ```json
 {
     "name": "user",
-    "hash": "1000:e341d0bb07a946f277a23fe4ed6d05fee126d73a8bf746f0:c146c3aa147b3ecf7e9ecf5b1e173826e129d62a70930965",
+    "mail": "user@user.de",
+    "admin": true
+}
+```
+#### PUT
+```json
+{
+    "name": "user",
+    "hash": "*************",
     "mail": "user@user.de",
     "admin": true
 }
