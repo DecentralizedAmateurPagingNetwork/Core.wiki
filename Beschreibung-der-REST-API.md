@@ -328,22 +328,34 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 ### Repräsentation
 ```json
 {
-    "name": "name",
-    "longitude": "-45.12345678",
-    "latitude": "56.12345678",
-    "power": "100.123",
-    "nodeName": "nodeName",
-    "address": {
-        "ip_addr": "192.168.000.002",
-        "port": 1337
-    },
-    "timeSlot": "0123456789 ABCDEF",
-    "ownerNames": [
-        "user "
-    ],
-    "deviceType": "RASPPAGER1",
-    "status": "ONLINE"
-}
+        "name": "name",
+        "authKey": "**********",
+        "longitude": "-45.12345678",
+        "latitude": "56.12345678",
+        "power": "100.123",
+        "nodeName": "nodeName",
+        "address": {
+            "ip_addr": "192.168.000.002",
+            "port": 1337
+        },
+        "timeSlot": "0123456789 ABCDEF",
+        "ownerNames": [
+            "user"
+        ],
+        "deviceType": "UniPager-RaspagerV1",
+        "deviceVersion": "0.5.1",
+        "callCount": 666,
+        "status": "OFFLINE",
+        "antennaAboveGroundLevel": 42,
+        "antennaType": "OMNI",
+        "antennaDirection": 0,
+        "antennaGainDbi": 0,
+        "lastUpdate": "2016-07-18T18:07:30.656Z",
+        "usage": "WIDERANGE",
+        "identificationAddress": 1,
+        "lastConnected": "2018-02-26T18:07:34.187Z",
+        "connectedSince": "2018-02-26T18:07:34.187Z"
+    }
 ```
 
 ## UserResource
