@@ -198,7 +198,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
      "version": "1.1.3.10"
 }
 ```
-#### `PUT`??
+#### `PUT`
 ```json
 {
     "name": "name",
