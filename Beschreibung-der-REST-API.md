@@ -179,6 +179,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 * `GET` Abfrage ohne `[NAME]` liefert alle `Nodes` (bei nicht verbundenen Knoten wird keine IP und kein Port geliefert).
 
 ### Repräsentation
+#### `GET`
 ```json
 {
     "name": "name",
@@ -189,10 +190,32 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
         "port": 7800
     },
     "status": "SUSPENDED",
-    "key": "1000:83608 ec9bb285bec067b5b593c0fd6eaa5512852658a243f:0175eedd753c342e54d8a00a81104c92f49d7848c3592361"
+    "ownerNames": [
+         "dh3wr",
+         "dj7lc"
+     ],
+     "version": "1.1.3.10"
 }
 ```
-
+#### `PUT`??
+```json
+{
+    "name": "name",
+    "longitude": "-45.12345678",
+    "latitude": "56.12345678",
+    "address": {
+        "ip_addr": "192.168.000.001",
+        "port": 7800
+    },
+    "status": "SUSPENDED",
+    "ownerNames": [
+         "dh3wr",
+         "dj7lc"
+     ],
+     "key": "************"
+     "version": "1.1.3.10"
+}
+```
 ## RubricResource
 
 ### Methoden
