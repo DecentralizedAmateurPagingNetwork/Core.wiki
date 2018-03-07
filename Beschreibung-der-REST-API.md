@@ -177,6 +177,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 * `key` wird intern als Hash gespeichert, beim Erstellen wird die Angabe des gewünschten Keys im Klartext erwartet
 * `address` wird automatisch ermittelt und muss beim Erstellen nicht angegeben werden
 * `GET` Abfrage ohne `[NAME]` liefert alle `Nodes` (bei nicht verbundenen Knoten wird keine IP und kein Port geliefert).
+* Mögliche Status: `PUT`:`ONLINE`,`SUSPENDED`;`GET`:`ONLINE`,`SUSPENDED`,`ERROR`
 
 ### Repräsentation
 #### `GET`
@@ -211,9 +212,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
     "ownerNames": [
          "dh3wr",
          "dj7lc"
-     ],
-     "key": "************",
-     "version": "1.1.3.10"
+     ]
 }
 ```
 ## RubricResource
