@@ -53,6 +53,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
 {
     "name": " name ",
     "description": " description ",
+    "numeric": false,
     "pagers": [{
         "number": 1234567,
         "name": " name "
