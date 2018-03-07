@@ -212,7 +212,7 @@ Unter [http://DAPNET_CORE_SERVER.org/application.wadl]() lässt sich eine automa
          "dh3wr",
          "dj7lc"
      ],
-     "key": "************"
+     "key": "************",
      "version": "1.1.3.10"
 }
 ```
