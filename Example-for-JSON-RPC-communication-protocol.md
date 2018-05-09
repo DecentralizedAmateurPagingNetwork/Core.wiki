@@ -1,4 +1,4 @@
-### JSON-RCP communication protocol between Unipager/DAPNET-Proxy and DAPNET-Core
+### JSON-RPC communication protocol between Unipager/DAPNET-Proxy and DAPNET-Core
 
 Überarbeitung Ralf DH3WR 13.3.2018: Anpassung an JSON-RPC
 
